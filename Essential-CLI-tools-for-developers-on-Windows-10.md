@@ -150,3 +150,16 @@ This should start the ssh-agent.
 
 ## I see  icons on the command-line
 
+The fonts that the custom shells use are UTF-8, so you'll need UTF-8 fonts installed. You'll also need so-called "powerline" fonts. Fortunately, there's a simple script you can run to install a whole bunch of cool fonts that will work nicely on your consoles.
+
+Here are the steps for installing the fonts. Open a PowerShell and enter the following commands:
+
+You will need UTF-8 fonts installed that the custom themes make use of. You can get them via
+some github repository and by executing a PowerShell script with the following:
+
+```
+cd *project directory of your choice*
+git clone https://github.com/powerline/fonts.git
+.\install.ps1
+```
+
