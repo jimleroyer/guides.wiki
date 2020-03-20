@@ -2,12 +2,19 @@
 
 This is a guide for a proper Windows 10 CLI development environment. Yeah, Linux and
 MacOSX are pretty awesome in there... but Microsoft has made some tremendeous improvements
-in that direction. So either you got no choice or you simply want a comfy slipper CLI
-to work with on your native OS, please get on the ride with me... 
+in that direction. So either get on the ride with me for a comfy-slipper CLI
+to work with on Windows 10. 
 
 # The essential tools
 
+These are the first and esssential tools to install for a productive developer's experience 
+on Windows 10.
+
 ## [Windows Terminal](https://github.com/microsoft/terminal)
+
+> ℹ️ **A must-have** for its rich CLI experience that includes updated and modern features, bringing
+the Linux/MacOSX experience to the Windows terminal world. For example, search and re-execute 
+any previous command by hitting the `CTRL+R` shortcut.
 
 > Windows Terminal is a new, modern, feature-rich, productive terminal application for 
 command-line users. It includes many of the features most frequently requested by the Windows 
@@ -15,17 +22,20 @@ command-line community including support for tabs, rich text, globalization, con
 theming & styling, and more.
 
 At this time, the modern version of the Windows terminal is not yet available in Windows 10
-default installation. [Head to the Microsoft Store and install it from there](https://aka.ms/windowsterminal).
+default installation. So you need to [head to the Microsoft Store and install it from there](https://aka.ms/windowsterminal). 
 
-**A must-have** for its rich CLI experience. For example, search and re-execute any previous 
-command by hitting the `CTRL+R` shortcut.
-
-If you already installed  [Chocolatey](https://chocolatey.org/) on your system (but we'll
-install Scoop instead next in this guide)...
+If you already installed  [Chocolatey](https://chocolatey.org/) on your system, you can use
+the following command, but if you don't have, get it through the [Microsoft Store]
+(https://aka.ms/windowsterminal) instead, as we'll install Scoop next anyway. 
 
 ```
 choco install microsoft-windows-terminal
 ```
+
+To learn more on how to use and configure the terminal, head to 
+[the documentation](https://github.com/microsoft/terminal/blob/master/doc/user-docs/index.md).
+To learn about how to customize the background image or colors, [head
+in that other direction](https://www.howtogeek.com/426346/how-to-customize-the-new-windows-terminal-app/).
 
 ## [Scoop](https://scoop.sh/)
 
@@ -54,7 +64,7 @@ scoop install aria2
 This should speed up future downloads made by Scoop, as the latter can leverage 
 [aria2](https://aria2.github.io/). 
 
-**A must-have** for its multi-format capabilities. For example, to download Ubuntu torrent
+> ℹ️ **A must-have** for its multi-format capabilities. For example, to download Ubuntu torrent
 with secure encrypted transport and no limit on the seed ratio after the download 
 is made (this will continue to seed after the download until you stop the command):
 
@@ -82,7 +92,7 @@ scoop install git
 scoop install pshazz
 ```
 
-**A must-have** for its *git* command-line auto-completion.
+> ℹ️ **A must-have** for its *git* command-line auto-completion.
 
 ## sudo [from psutils](https://github.com/lukesampson/psutils)
 
@@ -119,3 +129,24 @@ The classic POSIX command, popularized by Gunther in a ding dong moment.
 ```
 scoop install touch
 ```
+
+# Troubleshooting
+
+## unable to start ssh-agent service, error :1058
+
+It's possible that the ssh-agent service is currently not running. Check the status with that command:
+
+```
+Get-Service | Where {$_.name –eq 'ssh-agent'}
+```
+
+If the status is *stopped*, run that command to start it:
+
+```
+Start-Service -Name ssh-agent
+```
+
+This should start the ssh-agent. 
+
+## I see  icons on the command-line
+
