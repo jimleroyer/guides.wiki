@@ -23,8 +23,7 @@ At this time, the modern version of the Windows terminal is not yet available in
 default installation. So you need to [head to the Microsoft Store and install it from there](https://aka.ms/windowsterminal). 
 
 If you already installed  [Chocolatey](https://chocolatey.org/) on your system, you can use
-the following command, but if you don't have, get it through the [Microsoft Store]
-(https://aka.ms/windowsterminal) instead, as we'll install Scoop next anyway. 
+the following command, but if you don't have, get it through the [Microsoft Store](https://aka.ms/windowsterminal) instead, as we'll install Scoop next anyway. 
 
 ```
 choco install microsoft-windows-terminal
