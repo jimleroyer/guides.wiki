@@ -123,8 +123,8 @@ scoop install gitignore
 ```
 
 **A must-have** to generate a gitignore file based on a combination of your favorite tools! For
-example, if you are an unlikely vim user and Kotlin developer, the following would generate
-gitignore entries for both tools:
+example, if you are an unlikely Kotlin developer using vim to edit its files, the following would 
+generate gitignore entries for both tools:
 
 ```
 gitignore.cmd vim kotlin
