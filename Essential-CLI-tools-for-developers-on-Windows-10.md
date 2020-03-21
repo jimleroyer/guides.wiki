@@ -5,7 +5,7 @@ to work with on Windows 10.
 
 # The essential tools
 
-These are the first and esssential tools to install for a productive developer's experience 
+These are the first and esssential CLI tools to install for a productive developer's experience 
 on Windows 10.
 
 ## [Windows Terminal](https://github.com/microsoft/terminal)
