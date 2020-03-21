@@ -138,6 +138,18 @@ The classic POSIX command, popularized by Gunther in a ding dong moment.
 scoop install touch
 ```
 
+## [PsHosts](https://github.com/richardszalay/pshosts)
+
+> PsHosts is a PowerShell Module that provides Cmdlets for manipulating the local hosts file on Windows, Linux, and macOS. Supports tab completion for hostnames.
+
+```
+# Install with admin account with..
+Install-Module PsHosts 
+
+# ..or with regular user but no creation/destruction commands will be permitted.
+Install-Module PsHosts -Scope CurrentUser
+```
+
 # Troubleshooting
 
 ## unable to start ssh-agent service, error :1058
@@ -171,15 +183,3 @@ git clone https://github.com/powerline/fonts.git
 .\install.ps1
 ```
 
-## [PsHosts](https://github.com/richardszalay/pshosts)
-
-> PsHosts is a PowerShell Module that provides Cmdlets for manipulating the local hosts file on Windows, Linux, and macOS. Supports tab completion for hostnames.
-
-```
-# Install with admin account with..
-Install-Module PsHosts 
-
-# ..or with regular user but no creation/destruction commands will be permitted.
-Install-Module PsHosts -Scope CurrentUser
-```
-## 
