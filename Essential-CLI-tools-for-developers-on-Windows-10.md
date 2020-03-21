@@ -46,8 +46,8 @@ Invoke-Expression (New-Object System.Net.WebClient).DownloadString('https://get.
 Scoop is a package manager for Windows 10, quite similar to MacOSX HomeBrew in spirit. There
 are other package managers such as [Chocolatey](https://chocolatey.org/). From my observations, 
 Scoop is more oriented to devtools whereas Chocolatey is more to general users' tools. For 
-example, you can install Kotlin with Scoop but you can install the Windows Terminal with Chocolatey. 
-I prefer Scoop so far for its Homebrew feeling.
+example, you can install Kotlin with Scoop but not with Chocolatey... but you can install 
+the Windows Terminal with the latter! I prefer Scoop so far for its Homebrew feeling.
 
 ## [aria2](https://aria2.github.io/)
 
