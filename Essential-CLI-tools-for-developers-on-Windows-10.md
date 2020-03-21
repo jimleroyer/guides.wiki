@@ -101,7 +101,7 @@ scoop install pshazz
 Install-Module ZLocation -Scope CurrentUser; Import-Module ZLocation; Add-Content -Value "`r`n`r`nImport-Module ZLocation`r`n" -Encoding utf8 -Path $profile.CurrentUserAllHosts
 ```
 
-## sudo [from psutils](https://github.com/lukesampson/psutils)
+## sudo ([from psutils](https://github.com/lukesampson/psutils))
 
 A familiar tool to escalate permissions on the CLI.
 
