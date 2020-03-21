@@ -182,3 +182,16 @@ git clone https://github.com/powerline/fonts.git
 .\install.ps1
 ```
 
+## With the `help` cmd, I keep seeing `Get-Help cannot find the Help files for this cmdlet on this computer.`
+
+The help files are probably not available on your Windows installation. Open a **PowerShell**
+by **running it as an administrator**. You can't do that with the Windows Terminal: it has to
+be a PowerShell terminal. Once opened, simply running the `help` alias command should trigger
+the file download but you can explicitly ask for it by running this command:
+
+```
+Update-Help
+```
+
+All help files should be downloaded without any error. You can then have a help description
+on the next execution of the `help` alias command. 
