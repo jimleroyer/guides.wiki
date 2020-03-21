@@ -90,7 +90,9 @@ scoop install git
 scoop install pshazz
 ```
 
-> ℹ️ **A must-have** for its *git* command-line auto-completion.
+> ℹ️ **A must-have** for its *git* command-line auto-completion and branch status.
+
+![](https://github.com/jimleroyer/guides/raw/master/images/windows-10-cli-essentials/CLI-pshazz.png)
 
 ## [ZLocation](https://github.com/vors/ZLocation)
 
