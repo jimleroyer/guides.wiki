@@ -1,4 +1,4 @@
-# Welcome
+# Essential CLI tools for developers on Windows 10 (and extra bonus of nice to have)
 
 This is a guide for a proper Windows 10 CLI development environment. Yeah, Linux and
 MacOSX are pretty awesome in there... but Microsoft has made some tremendeous improvements
@@ -94,6 +94,14 @@ scoop install pshazz
 
 > ℹ️ **A must-have** for its *git* command-line auto-completion.
 
+## [ZLocation](https://github.com/vors/ZLocation)
+
+> Tracks your most used directories, based on number of previously run commands. After a short learning phase, z will take you to the most popular directory that matches all of the regular expressions given on the command line. You can use Tab-Completion / Intellisense to pick directories that are not the first choice.
+
+```
+Install-Module ZLocation -Scope CurrentUser; Import-Module ZLocation; Add-Content -Value "`r`n`r`nImport-Module ZLocation`r`n" -Encoding utf8 -Path $profile.CurrentUserAllHosts
+```
+
 ## sudo [from psutils](https://github.com/lukesampson/psutils)
 
 A familiar tool to escalate permissions on the CLI.
@@ -163,3 +171,15 @@ git clone https://github.com/powerline/fonts.git
 .\install.ps1
 ```
 
+## [PsHosts](https://github.com/richardszalay/pshosts)
+
+> PsHosts is a PowerShell Module that provides Cmdlets for manipulating the local hosts file on Windows, Linux, and macOS. Supports tab completion for hostnames.
+
+```
+# Install with admin account with..
+Install-Module PsHosts 
+
+# ..or with regular user but no creation/destruction commands will be permitted.
+Install-Module PsHosts -Scope CurrentUser
+```
+## 
