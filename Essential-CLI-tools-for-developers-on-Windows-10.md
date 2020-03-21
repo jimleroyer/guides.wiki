@@ -58,8 +58,8 @@ via built-in JSON-RPC and XML-RPC interfaces.
 scoop install aria2
 ```
 
-This should speed up future downloads made by Scoop, as the latter can leverage 
-[aria2](https://aria2.github.io/). 
+This should speed up future downloads made by Scoop, as the latter automatically leverages 
+[aria2](https://aria2.github.io/) once installed. 
 
 > ℹ️ **A must-have** for its multi-format capabilities. For example, to download Ubuntu torrent
 with secure encrypted transport and no limit on the seed ratio after the download 
