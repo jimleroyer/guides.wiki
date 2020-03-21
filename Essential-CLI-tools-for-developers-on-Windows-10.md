@@ -126,7 +126,7 @@ example, if you are an unlikely Kotlin developer using vim to edit its files, th
 generate gitignore entries for both tools:
 
 ```
-gitignore vim kotlin
+gitignore vim kotlin > .gitignore
 ```
 
 ## [touch](https://github.com/lukesampson/psutils)
