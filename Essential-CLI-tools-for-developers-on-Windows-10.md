@@ -177,7 +177,7 @@ You will need UTF-8 fonts installed that the custom themes make use of. You can 
 some github repository and by executing a PowerShell script with the following:
 
 ```
-cd *project directory of your choice*
+cd $projectDirectory
 git clone https://github.com/powerline/fonts.git
 .\install.ps1
 ```
