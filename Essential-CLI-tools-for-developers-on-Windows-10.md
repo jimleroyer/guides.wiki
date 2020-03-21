@@ -1,5 +1,3 @@
-# Essential CLI tools for developers on Windows 10 (and extra bonus of nice-to-haves)
-
 This is a guide for a proper Windows 10 CLI development environment. Yeah, Linux and
 MacOSX are pretty awesome in there... but Microsoft has made some tremendeous improvements
 in that direction. So either get on the ride with me for a comfy-slipper CLI
