@@ -161,6 +161,22 @@ Install-Module PsHosts
 Install-Module PsHosts -Scope CurrentUser
 ```
 
+# PowerShell customizations
+
+Locate the profile location of your windows installation. If the profile file does
+not already exist, the following code will create it for you and tell you of its
+location. 
+
+```
+if (Test-Path $PROFILE.CurrentUserCurrentHost) {
+  Write-Output "Profile is located at $PROFILE.CurrentUserCurrentHost"
+} else {
+  New-Item $PROFILE.CurrentUserCurrentHost
+  Write-Output "Created profile at $PROFILE.CurrentUserCurrentHost location."
+}
+```
+
+
 # Troubleshooting
 
 ## unable to start ssh-agent service, error :1058
