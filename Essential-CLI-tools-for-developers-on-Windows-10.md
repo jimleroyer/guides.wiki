@@ -108,13 +108,13 @@ A familiar tool to escalate permissions on the CLI.
 ```
 scoop install sudo
 ```
-# The Windows Subsystem for Linux
+# [The Windows Subsystem for Linux](https://docs.microsoft.com/en-us/windows/wsl/faq)
 
 > ℹ️ **A must-have** for running projects and environments that relies on Linux tools and 
 has no compatibility for the Microsoft CLI tools. The WSL is a compatibility layer for 
 running Linux binary executables (in ELF format) natively on Windows 10. Hence, with WSL 
 enabled, Windows becomes a hybrid system that can adapt to the environments built for Linux 
-command line environments (and potentially with POSIX compatible environments such as Mac),
+command line environments (and potentially with POSIX compatible environments such as MacOSX),
 completely embracing these to provide the ultimate developer's experience. 
 
 Follow the [installation guide as instructed over here](https://docs.microsoft.com/en-us/windows/wsl/install-win10).
