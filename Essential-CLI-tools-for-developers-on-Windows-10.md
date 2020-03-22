@@ -110,6 +110,13 @@ scoop install sudo
 ```
 # The Windows Subsystem for Linux
 
+> ℹ️ **A must-have** for projects that relies on Linux tools and has no compatibility 
+for Microsoft CLI. Windows becomes a hybrid system that can adapt to the 
+environments built for Linux or Mac command line environments, completely embracing
+these to provide the ultimate developer's experience. Now as long as they are not
+proceeding to the [extinguish phase of their known policy]
+(https://en.wikipedia.org/wiki/Embrace,_extend,_and_extinguish), everyone wins.
+
 Follow the [installation guide as instructed over here](https://docs.microsoft.com/en-us/windows/wsl/install-win10).
 
 **TODO**: Add more configuration details. 
@@ -126,7 +133,7 @@ A set of tools that are not essentials but quite nice to have on the CLI.
 scoop install gitignore
 ```
 
-**A must-have** to generate a gitignore file based on a combination of your favorite tools! For
+> ℹ️ **A must-have** to generate a gitignore file based on a combination of your favorite tools! For
 example, if you are an unlikely Kotlin developer using vim to edit its files, the following would 
 generate gitignore entries for both tools:
 
