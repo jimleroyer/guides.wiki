@@ -114,8 +114,7 @@ scoop install sudo
 for Microsoft CLI. Windows becomes a hybrid system that can adapt to the 
 environments built for Linux or Mac command line environments, completely embracing
 these to provide the ultimate developer's experience. Now as long as they are not
-proceeding to the [extinguish phase of their known policy]
-(https://en.wikipedia.org/wiki/Embrace,_extend,_and_extinguish), everyone wins.
+proceeding to the [extinguish phase of their known policy](https://en.wikipedia.org/wiki/Embrace,_extend,_and_extinguish), everyone wins.
 
 Follow the [installation guide as instructed over here](https://docs.microsoft.com/en-us/windows/wsl/install-win10).
 
