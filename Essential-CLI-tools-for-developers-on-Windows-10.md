@@ -108,6 +108,11 @@ A familiar tool to escalate permissions on the CLI.
 ```
 scoop install sudo
 ```
+# The Windows Subsystem for Linux
+
+Follow the [installation guide as instructed over here](https://docs.microsoft.com/en-us/windows/wsl/install-win10).
+
+**TODO**: Add more configuration details. 
 
 # The extra tools
 
