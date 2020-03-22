@@ -110,11 +110,12 @@ scoop install sudo
 ```
 # The Windows Subsystem for Linux
 
-> ℹ️ **A must-have** for projects that relies on Linux tools and has no compatibility 
-for Microsoft CLI. Windows becomes a hybrid system that can adapt to the 
-environments built for Linux or Mac command line environments, completely embracing
-these to provide the ultimate developer's experience. Now as long as they are not
-proceeding to the [extinguish phase of their known strategy](https://en.wikipedia.org/wiki/Embrace,_extend,_and_extinguish), everyone wins.
+> ℹ️ **A must-have** for running projects and environments that relies on Linux tools and 
+has no compatibility for the Microsoft CLI tools. The WSL is a compatibility layer for 
+running Linux binary executables (in ELF format) natively on Windows 10. Hence, with WSL 
+enabled, Windows becomes a hybrid system that can adapt to the environments built for Linux 
+command line environments (and potentially with POSIX compatible environments such as Mac),
+completely embracing these to provide the ultimate developer's experience. 
 
 Follow the [installation guide as instructed over here](https://docs.microsoft.com/en-us/windows/wsl/install-win10).
 
