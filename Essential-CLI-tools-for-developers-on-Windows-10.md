@@ -199,4 +199,6 @@ Terminal.
 
 ## Git ask me non-stop for my passphrase
 
-Follow steps as detailed [in this StackOverflow answer](https://stackoverflow.com/a/58784438/647641).
+Follow steps as detailed [in this StackOverflow answer](https://stackoverflow.com/a/58784438/647641). 
+This is the simplest solution for Windows 10 that does not involve extra installation of
+tools whatsoever. 
