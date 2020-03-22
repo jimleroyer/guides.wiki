@@ -196,3 +196,7 @@ Update-Help
 All help files should be downloaded without any error. You can then have a help description
 on the next execution of the `help` alias command, even for non-admin users and in the Windows
 Terminal. 
+
+## Git ask me non-stop for my passphrase
+
+Follow steps as detailed [in this StackOverflow answer](https://stackoverflow.com/a/58784438/647641).
