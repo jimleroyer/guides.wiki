@@ -108,18 +108,7 @@ A familiar tool to escalate permissions on the CLI.
 ```
 scoop install sudo
 ```
-# [The Windows Subsystem for Linux](https://docs.microsoft.com/en-us/windows/wsl/faq)
 
-> ℹ️ **A must-have** for running projects and environments that relies on Linux tools and 
-has no compatibility for the Microsoft CLI tools. The WSL is a compatibility layer for 
-running Linux binary executables (in ELF format) natively on Windows 10. Hence, with WSL 
-enabled, Windows becomes a hybrid system that can adapt to the environments built for Linux 
-command line environments (and potentially with POSIX compatible environments such as MacOSX),
-completely embracing these to provide the ultimate developer's experience. 
-
-Follow the [installation guide as instructed over here](https://docs.microsoft.com/en-us/windows/wsl/install-win10).
-
-**TODO**: Add more configuration details. 
 
 # The extra tools
 
@@ -230,3 +219,70 @@ Terminal.
 Follow steps as detailed [in this StackOverflow answer](https://stackoverflow.com/a/58784438/647641). 
 This is the simplest solution for Windows 10 that does not involve extra installation of
 tools whatsoever. 
+
+
+# [The Windows Subsystem for Linux](https://docs.microsoft.com/en-us/windows/wsl/faq)
+
+> ℹ️ **A must-have** for running projects and environments that relies on Linux tools and 
+has no compatibility for the Microsoft CLI tools. The WSL is a compatibility layer for 
+running Linux binary executables (in ELF format) natively on Windows 10. Hence, with WSL 
+enabled, Windows becomes a hybrid system that can adapt to the environments built for Linux 
+command line environments (and potentially with POSIX compatible environments such as MacOSX),
+completely embracing these to provide the ultimate developer's experience. 
+
+## Installation
+
+The [installation guide is over here](https://docs.microsoft.com/en-us/windows/wsl/install-win10), 
+but... here are the steps, basically:
+
+1. Make sure the WSL is activated in your Windows 10 installation.
+
+```
+Enable-WindowsOptionalFeature -Online -FeatureName Microsoft-Windows-Subsystem-Linux
+```
+
+You will have to reboot if that wasn't already activated. 
+
+2.a. Head over to the Windows store to install your favorite Linux distribution. 
+[Here is the link for Ubuntu.](https://www.microsoft.com/en-us/p/ubuntu-1804/9n9tngvndl3q)
+
+2.b. Or if you're a lazy programmer at heart and don't want to leave the comfort of the
+command-line (for Ubuntu 18/x64 arch):
+
+```
+Add-AppxPackage .\CanonicalGroupLimited.Ubuntu18.04onWindows_1804.2018.817.0_x64__79rhkp1fndgsc.Appx
+``` 
+
+## Running it
+
+To start the installed distribution into your session, you can either start it from your
+Start menu or by executing the (*wsl*)[https://docs.microsoft.com/en-us/windows/wsl/reference] 
+command on the prompt. With no parameters, the command will launch your default distribution:
+
+```
+wsl
+```
+
+Once the Linux-flavored shell comes up (most likely bash), make sure to update your distribution 
+to its latest:
+
+```
+sudo apt update && sudo apt upgrade -y
+```
+
+## Graphical applications and misc. 
+
+[The Ubuntu Wiki page on WSL](https://wiki.ubuntu.com/WSL) has many goodies on proper 
+installation and even guidance on how to install graphical application using a *X Server*. 
+**I didn't try it myself.**
+
+## Caveats
+
+> :warning: **A word of caution**: Do not modify the Linux files using the Windows application and tools.
+For more information on that topic, [head over at this link](https://devblogs.microsoft.com/commandline/do-not-change-linux-files-using-windows-apps-and-tools/#comment-85115). 
+
+## Custom Linux distribution installation
+
+Installing a custom distribution seems to be possible and some tools exist to make the
+task easy to perform. [WSLInstall](https://github.com/Biswa96/WSLInstall) is one which 
+will require you to run the tool on your favorite distribution.
