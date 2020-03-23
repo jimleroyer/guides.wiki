@@ -260,6 +260,11 @@ command-line (for Ubuntu 18/x64 arch):
 Add-AppxPackage .\CanonicalGroupLimited.Ubuntu18.04onWindows_1804.2018.817.0_x64__79rhkp1fndgsc.Appx
 ``` 
 
+> ℹ️ **Custom Linux distribution**: Installing a custom distribution of your choice seems 
+possible and some tools exist to make the task easy to perform. 
+[WSLInstall](https://github.com/Biswa96/WSLInstall) is one which will require you to run 
+the tool on your favorite distribution. 
+
 ## Running it
 
 To start the installed distribution into your session, you can either start it from your
@@ -287,9 +292,3 @@ installation and even guidance on how to install graphical application using a *
 
 > :warning: **A word of caution**: Do not modify the Linux files using the Windows application and tools.
 For more information on that topic, [head over at this link](https://devblogs.microsoft.com/commandline/do-not-change-linux-files-using-windows-apps-and-tools/#comment-85115). 
-
-## Custom Linux distribution installation
-
-Installing a custom distribution seems to be possible and some tools exist to make the
-task easy to perform. [WSLInstall](https://github.com/Biswa96/WSLInstall) is one which 
-will require you to run the tool on your favorite distribution.
