@@ -266,7 +266,7 @@ Installing a custom distribution of your choice seems possible and some tools ex
 make the task easy to perform. [WSLInstall](https://github.com/Biswa96/WSLInstall) is 
 one which will require you to run the tool on your favorite distribution. 
 
-## Running it
+## Running the Linux shell using WSL
 
 To start the installed distribution into your session, you can either start it from your
 Start menu or by executing the (*wsl*)[https://docs.microsoft.com/en-us/windows/wsl/reference] 
@@ -282,6 +282,10 @@ to its latest:
 ```
 sudo apt update && sudo apt upgrade -y
 ```
+
+Your distribution will keep its updates on the next WSL invocation, i.e. there
+is no need to re-run it every time. Make sure to run it once in a while though
+as this is no part of Windows 10 automated updates. 
 
 ## Graphical applications and misc. 
 
