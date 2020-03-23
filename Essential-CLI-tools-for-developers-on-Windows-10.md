@@ -223,12 +223,17 @@ tools whatsoever.
 
 # [The Windows Subsystem for Linux](https://docs.microsoft.com/en-us/windows/wsl/faq)
 
-> ℹ️ **A must-have** for running projects and environments that relies on Linux tools and 
-has no compatibility for the Microsoft CLI tools. The WSL is a compatibility layer for 
-running Linux binary executables (in ELF format) natively on Windows 10. Hence, with WSL 
-enabled, Windows becomes a hybrid system that can adapt to the environments built for Linux 
-command line environments (and potentially with POSIX compatible environments such as MacOSX),
-completely embracing these to provide the ultimate developer's experience. 
+The Windows Subsystem for Linux deserves a section of its own, as this requires some
+extra instructions. Not all developers might want it but this is an indispensable when
+required (or if you just prefer one of the Linux shell :neckbeard:).
+
+> ℹ️ **A must-have** to have a Linux shell and tools a command away. Used to run projects 
+and environments that heavily relies on Linux tools and has no compatibility for the 
+Microsoft CLI tools. The WSL is a compatibility layer for running Linux binary executables 
+(in ELF format) natively on Windows 10. Hence, with WSL enabled, Windows becomes a hybrid 
+system that can adapt to the environments built for Linux command line environments (and 
+potentially with POSIX compatible environments such as MacOSX), completely embracing 
+these to provide the ultimate developer's experience. 
 
 ## Installation
 
@@ -242,6 +247,8 @@ Enable-WindowsOptionalFeature -Online -FeatureName Microsoft-Windows-Subsystem-L
 ```
 
 You will have to reboot if that wasn't already activated. 
+
+You have two choices next...
 
 2.a. Head over to the Windows store to install your favorite Linux distribution. 
 [Here is the link for Ubuntu.](https://www.microsoft.com/en-us/p/ubuntu-1804/9n9tngvndl3q)
