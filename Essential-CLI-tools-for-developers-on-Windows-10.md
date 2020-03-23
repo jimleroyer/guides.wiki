@@ -260,10 +260,11 @@ command-line (for Ubuntu 18/x64 arch):
 Add-AppxPackage .\CanonicalGroupLimited.Ubuntu18.04onWindows_1804.2018.817.0_x64__79rhkp1fndgsc.Appx
 ``` 
 
-> ℹ️ **Custom Linux distribution**: Installing a custom distribution of your choice seems 
-possible and some tools exist to make the task easy to perform. 
-[WSLInstall](https://github.com/Biswa96/WSLInstall) is one which will require you to run 
-the tool on your favorite distribution. 
+### Custom Linux distribution
+
+Installing a custom distribution of your choice seems possible and some tools exist to 
+make the task easy to perform. [WSLInstall](https://github.com/Biswa96/WSLInstall) is 
+one which will require you to run the tool on your favorite distribution. 
 
 ## Running it
 
