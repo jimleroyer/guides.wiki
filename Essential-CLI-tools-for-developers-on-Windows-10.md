@@ -8,14 +8,15 @@ to work with on Windows 10.
   - [Windows Terminal](#windows-terminal)
   - [Scoop](#scoop)
   - [aria2](#aria2)
-  - [git](#git)
   - [pshazz](#pshazz)
   - [z.lua](#zlua)
-  - [sudo (from psutils)](#sudo-from-psutils)
+  - [git](#git)
+  - [docker](#docker)
 - [The extra tools](#the-extra-tools)
   - [gitignore (from [psutils](https://github.com/lukesampson/psutils))](#gitignore-from-psutils)
   - [touch](#touch)
   - [PsHosts](#pshosts)
+  - [sudo (from psutils)](#sudo-from-psutils)
 - [The Windows Subsystem for Linux](#the-windows-subsystem-for-linux)
   - [Installation](#installation)
     - [Custom Linux distribution](#custom-linux-distribution)
@@ -95,14 +96,6 @@ is made (this will continue to seed after the download until you stop the comman
 aria2c.exe --bt-force-encryption true --seed-ratio=0.0 -T .\ubuntu-19.10-desktop-amd64.iso.torrent
 ```
 
-## [git](https://git-scm.com/)
-
-The popular distributed version control is installable via scoop.
-
-```
-scoop install git
-```
-
 ## [pshazz](https://github.com/lukesampson/pshazz)
 
 > Pshazz extends your powershell profile to add things like
@@ -138,12 +131,20 @@ $ZLuaLine = "`n# z.lua activation`n" + 'Invoke-Expression ($(lua ' + $ZLuaLocati
 Add-Content $PROFILE.CurrentUserCurrentHost $ZLuaLine 
 ```
 
-## sudo ([from psutils](https://github.com/lukesampson/psutils))
+## [git](https://git-scm.com/)
 
-A familiar tool to escalate permissions on the CLI.
+The popular distributed version control is installable via scoop.
 
 ```
-scoop install sudo
+scoop install git
+```
+
+## [docker](https://www.docker.com/)
+
+The one container solution that developers can't contain their jor for. ;)
+
+```
+scoop install docker
 ```
 
 
@@ -185,6 +186,14 @@ Install-Module PsHosts
 
 # ..or with regular user but no creation/destruction commands will be permitted.
 Install-Module PsHosts -Scope CurrentUser
+```
+
+## sudo ([from psutils](https://github.com/lukesampson/psutils))
+
+A familiar tool to escalate permissions on the CLI.
+
+```
+scoop install sudo
 ```
 
 
