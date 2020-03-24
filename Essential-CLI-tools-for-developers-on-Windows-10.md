@@ -187,61 +187,6 @@ Install-Module PsHosts -Scope CurrentUser
 ```
 
 
-# Troubleshooting
-
-## unable to start ssh-agent service, error :1058
-
-It's possible that the ssh-agent service is currently not running. Check the status with that command:
-
-```
-Get-Service | Where {$_.name –eq 'ssh-agent'}
-```
-
-If the status is *stopped*, run that command to start it:
-
-```
-Start-Service -Name ssh-agent
-```
-
-This should start the ssh-agent. 
-
-## I see  icons on the command-line
-
-The fonts that the custom shells use are UTF-8, so you'll need UTF-8 fonts installed. You'll also need so-called "powerline" fonts. Fortunately, there's a simple script you can run to install a whole bunch of cool fonts that will work nicely on your consoles.
-
-Here are the steps for installing the fonts. Open a PowerShell and enter the following commands:
-
-You will need UTF-8 fonts installed that the custom themes make use of. You can get them via
-some github repository and by executing a PowerShell script with the following:
-
-```
-cd $projectDirectory
-git clone https://github.com/powerline/fonts.git
-.\install.ps1
-```
-
-## With the `help` cmd, I keep seeing `Get-Help cannot find the Help files for this cmdlet on this computer.`
-
-The help files are probably not available on your Windows installation. Open a **PowerShell**
-by **running it as an administrator**. You can't do that with the Windows Terminal: it has to
-be a PowerShell terminal. Once opened, simply running the `help` alias command should trigger
-the file download but you can explicitly ask for it by running this command:
-
-```
-Update-Help
-```
-
-All help files should be downloaded without any error. You can then have a help description
-on the next execution of the `help` alias command, even for non-admin users and in the Windows
-Terminal. 
-
-## Git ask me non-stop for my passphrase
-
-Follow steps as detailed [in this StackOverflow answer](https://stackoverflow.com/a/58784438/647641). 
-This is the simplest solution for Windows 10 that does not involve extra installation of
-tools whatsoever. 
-
-
 # [The Windows Subsystem for Linux](https://docs.microsoft.com/en-us/windows/wsl/faq)
 
 The Windows Subsystem for Linux deserves a section of its own, as this requires some
@@ -318,3 +263,59 @@ installation and even guidance on how to install graphical application using a *
 
 > :warning: **A word of caution**: Do not modify the Linux files using the Windows application and tools.
 For more information on that topic, [head over at this link](https://devblogs.microsoft.com/commandline/do-not-change-linux-files-using-windows-apps-and-tools/#comment-85115). 
+
+
+# Troubleshooting
+
+## unable to start ssh-agent service, error :1058
+
+It's possible that the ssh-agent service is currently not running. Check the status with that command:
+
+```
+Get-Service | Where {$_.name –eq 'ssh-agent'}
+```
+
+If the status is *stopped*, run that command to start it:
+
+```
+Start-Service -Name ssh-agent
+```
+
+This should start the ssh-agent. 
+
+## I see  icons on the command-line
+
+The fonts that the custom shells use are UTF-8, so you'll need UTF-8 fonts installed. You'll also need so-called "powerline" fonts. Fortunately, there's a simple script you can run to install a whole bunch of cool fonts that will work nicely on your consoles.
+
+Here are the steps for installing the fonts. Open a PowerShell and enter the following commands:
+
+You will need UTF-8 fonts installed that the custom themes make use of. You can get them via
+some github repository and by executing a PowerShell script with the following:
+
+```
+cd $projectDirectory
+git clone https://github.com/powerline/fonts.git
+.\install.ps1
+```
+
+## With the `help` cmd, I keep seeing `Get-Help cannot find the Help files for this cmdlet on this computer.`
+
+The help files are probably not available on your Windows installation. Open a **PowerShell**
+by **running it as an administrator**. You can't do that with the Windows Terminal: it has to
+be a PowerShell terminal. Once opened, simply running the `help` alias command should trigger
+the file download but you can explicitly ask for it by running this command:
+
+```
+Update-Help
+```
+
+All help files should be downloaded without any error. You can then have a help description
+on the next execution of the `help` alias command, even for non-admin users and in the Windows
+Terminal. 
+
+## Git ask me non-stop for my passphrase
+
+Follow steps as detailed [in this StackOverflow answer](https://stackoverflow.com/a/58784438/647641). 
+This is the simplest solution for Windows 10 that does not involve extra installation of
+tools whatsoever. 
+
