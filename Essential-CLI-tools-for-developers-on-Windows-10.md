@@ -16,7 +16,6 @@ to work with on Windows 10.
   - [gitignore (from [psutils](https://github.com/lukesampson/psutils))](#gitignore-from-psutils)
   - [touch](#touch)
   - [PsHosts](#pshosts)
-- [PowerShell customizations](#powershell-customizations)
 - [Troubleshooting](#troubleshooting)
   - [unable to start ssh-agent service, error :1058](#unable-to-start-ssh-agent-service-error-1058)
   - [I see  icons on the command-line](#i-see--icons-on-the-command-line)
@@ -185,21 +184,6 @@ Install-Module PsHosts
 
 # ..or with regular user but no creation/destruction commands will be permitted.
 Install-Module PsHosts -Scope CurrentUser
-```
-
-# PowerShell customizations
-
-Locate the profile location of your windows installation. If the profile file does
-not already exist, the following code will create it for you and tell you of its
-location. 
-
-```
-if (Test-Path $PROFILE.CurrentUserCurrentHost) {
-  Write-Output "Profile is located at $PROFILE.CurrentUserCurrentHost"
-} else {
-  New-Item $PROFILE.CurrentUserCurrentHost
-  Write-Output "Created profile at $PROFILE.CurrentUserCurrentHost location."
-}
 ```
 
 
