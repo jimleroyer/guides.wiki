@@ -116,6 +116,8 @@ scoop install pshazz
 
 > Tracks your most used directories, based on number of previously run commands. After a short learning phase, z will take you to the most popular directory that matches all of the regular expressions given on the command line. You can use Tab-Completion / Intellisense to pick directories that are not the first choice.
 
+![Example of z.lua usage. ](https://github.com/jimleroyer/guides/raw/master/images/windows-10-cli-essentials/z.lua.png)
+
 ```
 scoop install lua
 scoop install z.lua
