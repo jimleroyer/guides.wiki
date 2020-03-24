@@ -5,13 +5,13 @@ in that direction. So either get on the ride with me for a comfy-slipper CLI
 to work with on Windows 10. 
 
 - [The essential tools](#the-essential-tools)
-  - [Windows Terminal](#windows-terminal)
-  - [Scoop](#scoop)
-  - [aria2](#aria2)
-  - [pshazz](#pshazz)
-  - [z.lua](#zlua)
-  - [git](#git)
-  - [docker](#docker)
+  - [Your Windows Terminal](#your-windows-terminal)
+  - [Your package manager -- Scoop](#your-package-manager----scoop)
+  - [Your download manager -- aria2](#your-download-manager----aria2)
+  - [Your Shell extension -- pshazz](#your-shell-extension----pshazz)
+  - [Your directory compass -- z.lua](#your-directory-compass----zlua)
+  - [Your version control -- git](#your-version-control----git)
+  - [Your container tool -- docker](#your-container-tool----docker)
 - [The extra tools](#the-extra-tools)
   - [gitignore (from [psutils](https://github.com/lukesampson/psutils))](#gitignore-from-psutils)
   - [touch](#touch)
@@ -35,7 +35,7 @@ to work with on Windows 10.
 These are the first and esssential CLI tools to install for a productive developer's experience 
 on Windows 10.
 
-## [Windows Terminal](https://github.com/microsoft/terminal)
+## Your [Windows Terminal](https://github.com/microsoft/terminal)
 
 > ℹ️ **A must-have** for its rich CLI experience that includes updated and modern features, bringing
 the Linux/MacOSX experience to the Windows terminal world. For example, search and re-execute 
@@ -61,7 +61,7 @@ To learn more on how to use and configure the terminal, head to
 To learn about how to customize the background image or colors, [head
 in that other direction](https://www.howtogeek.com/426346/how-to-customize-the-new-windows-terminal-app/).
 
-## [Scoop](https://scoop.sh/)
+## Your package manager -- [Scoop](https://scoop.sh/)
 
 > Scoop installs the tools you know and love
 
@@ -75,7 +75,7 @@ Scoop is more oriented to devtools whereas Chocolatey is more to general users' 
 example, you can install Kotlin with Scoop but not with Chocolatey... but you can install 
 the Windows Terminal with the latter! I prefer Scoop so far for its Homebrew feeling.
 
-## [aria2](https://aria2.github.io/)
+## Your download manager -- [aria2](https://aria2.github.io/)
 
 > aria2 is a lightweight multi-protocol & multi-source command-line download utility. 
 It supports HTTP/HTTPS, FTP, SFTP, BitTorrent and Metalink. aria2 can be manipulated 
@@ -96,7 +96,7 @@ is made (this will continue to seed after the download until you stop the comman
 aria2c.exe --bt-force-encryption true --seed-ratio=0.0 -T .\ubuntu-19.10-desktop-amd64.iso.torrent
 ```
 
-## [pshazz](https://github.com/lukesampson/pshazz)
+## Your Shell extension -- [pshazz](https://github.com/lukesampson/pshazz)
 
 > Pshazz extends your powershell profile to add things like
 > * A nicer prompt, including Git and Mercurial info
@@ -112,7 +112,7 @@ scoop install pshazz
 
 ![](https://github.com/jimleroyer/guides/raw/master/images/windows-10-cli-essentials/CLI-pshazz.png)
 
-## [z.lua](https://github.com/skywind3000/z.lua)
+## Your directory compass -- [z.lua](https://github.com/skywind3000/z.lua)
 
 > Tracks your most used directories, based on number of previously run commands. After a short learning phase, z will take you to the most popular directory that matches all of the regular expressions given on the command line. You can use Tab-Completion / Intellisense to pick directories that are not the first choice.
 
@@ -131,7 +131,7 @@ $ZLuaLine = "`n# z.lua activation`n" + 'Invoke-Expression ($(lua ' + $ZLuaLocati
 Add-Content $PROFILE.CurrentUserCurrentHost $ZLuaLine 
 ```
 
-## [git](https://git-scm.com/)
+## Your version control -- [git](https://git-scm.com/)
 
 The popular distributed version control is installable via scoop.
 
@@ -139,7 +139,7 @@ The popular distributed version control is installable via scoop.
 scoop install git
 ```
 
-## [docker](https://www.docker.com/)
+## Your container tool -- [docker](https://www.docker.com/)
 
 The one container solution that developers can't contain their jor for. ;)
 
