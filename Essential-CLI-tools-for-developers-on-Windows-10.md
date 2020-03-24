@@ -93,12 +93,23 @@ scoop install pshazz
 
 ![](https://github.com/jimleroyer/guides/raw/master/images/windows-10-cli-essentials/CLI-pshazz.png)
 
-## [ZLocation](https://github.com/vors/ZLocation)
+## [z.lua](https://github.com/skywind3000/z.lua)
 
 > Tracks your most used directories, based on number of previously run commands. After a short learning phase, z will take you to the most popular directory that matches all of the regular expressions given on the command line. You can use Tab-Completion / Intellisense to pick directories that are not the first choice.
 
 ```
-Install-Module ZLocation -Scope CurrentUser; Import-Module ZLocation; Add-Content -Value "`r`n`r`nImport-Module ZLocation`r`n" -Encoding utf8 -Path $profile.CurrentUserAllHosts
+scoop install lua
+scoop install z.lua
+
+# Let's add the z.lua activation in your PowerShell profile (and create the latter
+# if it doesn't exist yet). 
+if (!(Test-Path $PROFILE.CurrentUserCurrentHost)) {
+  New-Item $PROFILE.CurrentUserCurrentHost
+}
+
+$ZLuaLocation = "$(scoop info z.lua | select -Index 7 | ForEach-Object { $_.Trim() })\z.lua"
+$ZLuaLine = "`n# z.lua activation`n" + 'Invoke-Expression ($(lua ' + $ZLuaLocation + '  --init powershell) -join "`n")'
+Add-Content $PROFILE.CurrentUserCurrentHost $ZLuaLine 
 ```
 
 ## sudo ([from psutils](https://github.com/lukesampson/psutils))
