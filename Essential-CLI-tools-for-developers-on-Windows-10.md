@@ -1,7 +1,33 @@
+
 This is a guide for a proper Windows 10 CLI development environment. Yeah, Linux and
 MacOSX are pretty awesome in there... but Microsoft has made some tremendeous improvements
 in that direction. So either get on the ride with me for a comfy-slipper CLI
 to work with on Windows 10. 
+
+- [The essential tools](#the-essential-tools)
+  - [Windows Terminal](#windows-terminal)
+  - [Scoop](#scoop)
+  - [aria2](#aria2)
+  - [git](#git)
+  - [pshazz](#pshazz)
+  - [z.lua](#zlua)
+  - [sudo (from psutils)](#sudo-from-psutils)
+- [The extra tools](#the-extra-tools)
+  - [gitignore (from [psutils](https://github.com/lukesampson/psutils))](#gitignore-from-psutils)
+  - [touch](#touch)
+  - [PsHosts](#pshosts)
+- [PowerShell customizations](#powershell-customizations)
+- [Troubleshooting](#troubleshooting)
+  - [unable to start ssh-agent service, error :1058](#unable-to-start-ssh-agent-service-error-1058)
+  - [I see  icons on the command-line](#i-see--icons-on-the-command-line)
+  - [With the `help` cmd, I keep seeing `Get-Help cannot find the Help files for this cmdlet on this computer.`](#with-the-help-cmd-i-keep-seeing-get-help-cannot-find-the-help-files-for-this-cmdlet-on-this-computer)
+  - [Git ask me non-stop for my passphrase](#git-ask-me-non-stop-for-my-passphrase)
+- [The Windows Subsystem for Linux](#the-windows-subsystem-for-linux)
+  - [Installation](#installation)
+    - [Custom Linux distribution](#custom-linux-distribution)
+  - [Running the Linux shell using WSL](#running-the-linux-shell-using-wsl)
+  - [Graphical applications and misc.](#graphical-applications-and-misc)
+  - [Caveats](#caveats)
 
 # The essential tools
 
