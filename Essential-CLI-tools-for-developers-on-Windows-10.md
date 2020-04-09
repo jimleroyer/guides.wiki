@@ -138,15 +138,29 @@ Add-Content $PROFILE.CurrentUserCurrentHost $ZLuaLine
 > instead of the default behavior of cycling through all choices. The latter is quite
 > ineffective for long list.
 
-It happens that [PSReadLine](https://github.com/PowerShell/PSReadLine) is already
-installed on Windows 10 and we simply need to activate it with the following command:
+First, let's make sure that the PowerShellGet module latest version is installed. In a
+regular PowerShell console, install it with the following command.
 
 ```powershell
-Set-PSReadlineKeyHandler -Key Tab -Function Complete
+Install-Module -Name PowerShellGet -Force
 ```
 
-Add it to your PowerShell profile. For the lazy, execute these lines to get it automatically
-added:
+Then, **close all PowerShell consoles**, including any opened by your favorite IDE such
+as VSCode. Open an **admin-elevated regular command terminal (non-PowerShell)** to install
+the latest version of PSReadLine.
+
+```cmd
+powershell -noprofile -command "Install-Module PSReadLine -Force -SkipPublisherCheck -AllowPrerelease"
+```
+
+You might know or discover that PSReadline is already installed on Windows 10. It does
+not come with the latest version though. The updated version comes with important bug
+fixes and has a *slicker behavior*.
+
+![Slick PSReadLine autocompletion example](https://github.com/jimleroyer/guides/raw/master/images/windows-10-cli-essentials/psreadline.gif)
+
+You will have to update your profile to automatically load it into your environment.
+Execute the following and that will be done.
 
 ```powershell
 # Create the Profile file if not already existing.
@@ -270,8 +284,8 @@ The Windows Subsystem for Linux deserves a section of its own, as this requires 
 extra instructions. Not all developers might want it but this is an indispensable when
 required (or if you just prefer one of the Linux shell :neckbeard:).
 
-> ℹ️ **A must-have** to have a Linux shell and tools a command away. Used to run projects
-and environments that heavily relies on Linux tools and has no compatibility for the
+> ℹ️ **A must-have** to have a Linux shell and POSIX tools a command away. Use it for projects
+and environments that heavily relies on Linux tools and has no compatibility with the
 Microsoft CLI tools. The WSL is a compatibility layer for running Linux binary executables
 (in ELF format) natively on Windows 10. Hence, with WSL enabled, Windows becomes a hybrid
 system that can adapt to the environments built for Linux command line environments (and
