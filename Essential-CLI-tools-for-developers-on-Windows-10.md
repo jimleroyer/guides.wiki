@@ -1,4 +1,3 @@
-
 This is a guide for a proper Windows 10 CLI development environment. Yeah, Linux and
 MacOSX are pretty awesome in there... but Microsoft has made some tremendeous improvements
 in that direction. So either get on the ride with me for a comfy-slipper CLI
@@ -6,13 +5,13 @@ to work with on Windows 10.
 
 - [The essential tools](#the-essential-tools)
   - [Your Windows Terminal](#your-windows-terminal)
-  - [Your package manager -- Scoop](#your-package-manager----scoop)
-  - [Your download manager -- aria2](#your-download-manager----aria2)
-  - [Your Shell extension -- pshazz](#your-shell-extension----pshazz)
-  - [Your directory compass -- z.lua](#your-directory-compass----zlua)
-  - [Your TAB auto-completion -- (PSReadLine)](#your-tab-auto-completion----psreadline)
-  - [Your version control -- git](#your-version-control----git)
-  - [Your container tool -- docker](#your-container-tool----docker)
+  - [Scoop -- your package manager](#scoop----your-package-manager)
+  - [aria2 -- your download manager](#aria2----your-download-manager)
+  - [pshazz -- your shell prompt](#pshazz----your-shell-prompt)
+  - [z.lua -- your directory compass](#zlua----your-directory-compass)
+  - [PSReadLine -- your line auto-completion](#psreadline----your-line-auto-completion)
+  - [git -- your version control + git auto-completion](#git----your-version-control--git-auto-completion)
+  - [docker -- your container tool](#docker----your-container-tool)
 - [The extra tools](#the-extra-tools)
   - [GitHub CLI](#github-cli)
   - [gitignore (from [psutils](https://github.com/lukesampson/psutils))](#gitignore-from-psutils)
@@ -63,7 +62,7 @@ To learn more on how to use and configure the terminal, head to
 To learn about how to customize the background image or colors, [head
 in that other direction](https://www.howtogeek.com/426346/how-to-customize-the-new-windows-terminal-app/).
 
-## Your package manager -- [Scoop](https://scoop.sh/)
+## [Scoop](https://scoop.sh/) -- your package manager
 
 > Scoop installs the tools you know and love
 
@@ -77,7 +76,7 @@ Scoop is more oriented to devtools whereas Chocolatey is more to general users' 
 example, you can install Kotlin with Scoop but not with Chocolatey... but you can install
 the Windows Terminal with the latter! I prefer Scoop so far for its Homebrew feeling.
 
-## Your download manager -- [aria2](https://aria2.github.io/)
+## [aria2](https://aria2.github.io) -- your download manager
 
 > aria2 is a lightweight multi-protocol & multi-source command-line download utility.
 It supports HTTP/HTTPS, FTP, SFTP, BitTorrent and Metalink. aria2 can be manipulated
@@ -98,7 +97,7 @@ is made (this will continue to seed after the download until you stop the comman
 aria2c.exe --bt-force-encryption true --seed-ratio=0.0 -T .\ubuntu-19.10-desktop-amd64.iso.torrent
 ```
 
-## Your Shell extension -- [pshazz](https://github.com/lukesampson/pshazz)
+## [pshazz](https://github.com/lukesampson/pshazz) -- your shell prompt
 
 > Pshazz extends your powershell profile to add things like
 >
@@ -115,7 +114,7 @@ scoop install pshazz
 
 ![pshazz CLI example](https://github.com/jimleroyer/guides/raw/master/images/windows-10-cli-essentials/CLI-pshazz.png)
 
-## Your directory compass -- [z.lua](https://github.com/skywind3000/z.lua)
+## [z.lua](https://github.com/skywind3000/z.lua) -- your directory compass
 
 > Tracks your most used directories, based on number of previously run commands. After a short learning phase, z will take you to the most popular directory that matches all of the regular expressions given on the command line. You can use Tab-Completion / Intellisense to pick directories that are not the first choice.
 
@@ -133,14 +132,14 @@ $ZLuaLine = "`n# z.lua activation`n" + 'Invoke-Expression ($(lua ' + $ZLuaLocati
 Add-Content $PROFILE.CurrentUserCurrentHost $ZLuaLine
 ```
 
-## Your TAB auto-completion -- (PSReadLine)
+## PSReadLine -- your line auto-completion
 
 > ℹ️ **A must-have** to have a bash-like autocompletion that shows all choices at once
 > instead of the default behavior of cycling through all choices. The latter is quite
 > ineffective for long list.
 
-It happens that PSReadLine is already installed on Windows 10 and we simply need to activate
-it with the following command:
+It happens that [PSReadLine](https://github.com/PowerShell/PSReadLine) is already
+installed on Windows 10 and we simply need to activate it with the following command:
 
 ```powershell
 Set-PSReadlineKeyHandler -Key Tab -Function Complete
@@ -159,7 +158,7 @@ $PSReadLine = "`n# PSReadline (Better tab completion)`nSet-PSReadlineKeyHandler 
 Add-Content $PROFILE.CurrentUserCurrentHost $PSReadLine
 ```
 
-## Your version control -- [git](https://git-scm.com/)
+## [git](https://git-scm.com/) -- your version control + git auto-completion
 
 The popular distributed version control is installable via scoop.
 
@@ -178,7 +177,7 @@ Add-PoshGitToProfile
 The second command will automatically add the necessary posh-git import to your
 `$profile.CurrentUserCurrentHost` file.
 
-## Your container tool -- [docker](https://www.docker.com/)
+## [docker](https://www.docker.com/) -- your container tool
 
 The one container solution that developers can't contain their jor for. ;)
 
