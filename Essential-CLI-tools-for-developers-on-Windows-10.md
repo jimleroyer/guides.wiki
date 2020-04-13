@@ -84,9 +84,9 @@ command-line community including support for tabs, rich text, globalization, con
 theming & styling, and more.
 
 At this time, the modern version of the Windows terminal is not yet available in Windows 10
-default installation. You can install it by [heading to the Microsoft Store and install it from there](https://aka.ms/windowsterminal).
+default installation. You could install it by [heading to the Microsoft Store and install it from there](https://aka.ms/windowsterminal)...
 
-But let's try Scoop, which we just installed...
+...but let's try Scoop, which we just installed:
 
 ```powershell
 scoop install windows-terminal
