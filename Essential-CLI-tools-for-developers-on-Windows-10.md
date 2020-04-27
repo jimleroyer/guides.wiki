@@ -97,6 +97,9 @@ To learn more on how to use and configure the terminal, head to
 To learn about how to customize the background image or colors, [head
 in that other direction](https://www.howtogeek.com/426346/how-to-customize-the-new-windows-terminal-app/).
 
+You can find [my own configuration here](https://gist.github.com/jimleroyer/f8be8681d01097b5c4dc765823c0bcca) for inspiration and some
+sensible key bindings default.
+
 ## [aria2](https://aria2.github.io) -- your download manager
 
 > aria2 is a lightweight multi-protocol & multi-source command-line download utility.
