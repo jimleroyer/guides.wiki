@@ -15,6 +15,7 @@ if you want a comfy-slipper CLI to work with on Windows 10.
   - [z.lua -- your directory compass](#zlua----your-directory-compass)
   - [PSReadLine -- your line auto-completion](#psreadline----your-line-auto-completion)
   - [ripgrep -- your regex recursive search tool](#ripgrep----your-regex-recursive-search-tool)
+  - [bat -- your cat clone, with wings](#bat----your-cat-clone-with-wings)
   - [git -- your version control + git auto-completion](#git----your-version-control--git-auto-completion)
 - [The extra tools](#the-extra-tools)
   - [docker -- your container tool](#docker----your-container-tool)
@@ -206,6 +207,25 @@ There is no alternative on Windows installed by default. You could use
 [the `Select-String` Powershell cmdlet](https://antjanus.com/blog/web-development-tutorials/how-to-grep-in-powershell/)
 but it is not recursive nor supports the full range of features and performance 
 the [ripgrep](https://github.com/BurntSushi/ripgrep) offers.
+
+## [bat](https://github.com/sharkdp/bat) -- your cat clone, with wings
+
+> ℹ️ **A must-have** for its file highlighting, invisible characters display, 
+> integration with git and expanded features on top of the original cat.
+
+```powershell
+scoop install bat
+```
+
+For example, the following bare minimum command invocation...
+
+```powershell
+❯ bat .\windows-10-essential-cli-tools.md
+```
+
+...produces this.
+
+![bat CLI example](https://github.com/jimleroyer/guides/raw/master/images/windows-10-cli-essentials/bat.png)
 
 ## [git](https://git-scm.com/) -- your version control + git auto-completion
 
