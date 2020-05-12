@@ -230,7 +230,7 @@ to indicate the recent git additions.
 
 ![bat CLI example](https://github.com/jimleroyer/guides/raw/master/images/windows-10-cli-essentials/bat.png)
 
-## [fd](https://github.com/sharkdp/fd)
+## [fd](https://github.com/sharkdp/fd) -- your file finder
 
 > fd is a simple, fast and user-friendly alternative to find.
 
