@@ -14,9 +14,10 @@ if you want a comfy-slipper CLI to work with on Windows 10.
   - [starship -- your shell prompt](#starship----your-shell-prompt)
   - [z.lua -- your directory compass](#zlua----your-directory-compass)
   - [PSReadLine -- your line auto-completion](#psreadline----your-line-auto-completion)
+  - [ripgrep -- your regex recursive search tool](#ripgrep----your-regex-recursive-search-tool)
   - [git -- your version control + git auto-completion](#git----your-version-control--git-auto-completion)
-  - [docker -- your container tool](#docker----your-container-tool)
 - [The extra tools](#the-extra-tools)
+  - [docker -- your container tool](#docker----your-container-tool)
   - [GitHub CLI](#github-cli)
   - [gitignore (from [psutils](https://github.com/lukesampson/psutils))](#gitignore-from-psutils)
   - [Nodejs + npm](#nodejs--npm)
@@ -192,6 +193,20 @@ $PSReadLine = "`n# PSReadline (Better tab completion)`nSet-PSReadlineKeyHandler 
 Add-Content $PROFILE.CurrentUserCurrentHost $PSReadLine
 ```
 
+## [ripgrep](https://github.com/BurntSushi/ripgrep) -- your regex recursive search tool
+
+> ℹ️ **A must-have** for its **expanded features**, multi-platform support and
+> overall sheer **performance**.
+
+```powershell
+scoop install ripgrep
+```
+
+There is no alternative on Windows installed by default. You could use
+[the `Select-String` Powershell cmdlet](https://antjanus.com/blog/web-development-tutorials/how-to-grep-in-powershell/)
+but it is not recursive nor supports the full range of features and performance 
+the [ripgrep](https://github.com/BurntSushi/ripgrep) offers.
+
 ## [git](https://git-scm.com/) -- your version control + git auto-completion
 
 The popular distributed version control is installable via scoop.
@@ -211,6 +226,11 @@ Add-PoshGitToProfile
 The second command will automatically add the necessary posh-git import to your
 `$profile.CurrentUserCurrentHost` file.
 
+# The extra tools
+
+A set of tools that might not be for all developers but quite nice to have on 
+the CLI.
+
 ## [docker](https://www.docker.com/) -- your container tool
 
 The one container solution that developers can't contain their jor for. ;)
@@ -218,10 +238,6 @@ The one container solution that developers can't contain their jor for. ;)
 ```powershell
 scoop install docker
 ```
-
-# The extra tools
-
-A set of tools that are not essentials but quite nice to have on the CLI.
 
 ## GitHub CLI
 
