@@ -51,9 +51,9 @@ These are the first and esssential CLI tools to install for a productive develop
 on Windows 10.
 
 ## First things, first
-
+v7.1.0-rc.2
 Make sure you have the latest version of PowerShell installed. My Windows 10 installation
-bundled version 5.1 but the latest at the moment of this writing is 7.1. Check out your
+bundled version `5.1` but the latest at the moment of this writing is `7.1.0-rc.2`. Check out your
 version by opening a PowerShell session and executing that command:
 
 ```powershell
